@@ -1,0 +1,19 @@
+[global]
+name = "Phoenix Dev Environment"
+version = "3.0.0"
+created = "2026-07-09"
+
+[system]
+os = ["macos", "linux"]
+arch = ["x86_64", "arm64"]
+
+[packages]
+node = "18.x"
+git = "latest"
+vscode = "latest"
+
+[project]
+name = "hello-web"
+path = "~/projects/hello-web"
+container = "mcr.microsoft.com/devcontainers/javascript-node:18"
+start_command = "npm start"
